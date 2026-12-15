@@ -1,0 +1,10 @@
+campaign_logs/
+PyWhatKit_DB.txt
+demo/
+contacts.*
+*.xlsx
+*.csv
+poster.*
+*.png
+*.jpg
+.ipynb_checkpoints/
